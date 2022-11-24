@@ -1,0 +1,1 @@
+Il terminale serve per interfacciarsi con il sistema operativo.
