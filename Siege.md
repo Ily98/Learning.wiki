@@ -3,7 +3,9 @@ Questo programma serve per simulare una navigazione internet su un sito, ma il p
 (Farlo in locale sul proprio sito ok, farlo su un sito esterno è ILLEGALE a meno di avere il permesso del proprietario
 
 `siege URL_DI_DESTINATIONE -c RICHIESTE_PARALLELE`
-
+#Parametri 
+--no-parser
+Chiede sole ed esclusivamente l'hurl che ho richiesto.
 # per installarlo 
 zypper in siege
 
