@@ -6,3 +6,7 @@ Questo programma serve per simulare una navigazione internet su un sito, ma il p
 
 # per installarlo 
 zypper in siege
+
+Questo tipo di attacco di chiama DoS Denial of Service
+Non è molto efficacie se fatto da un unico dispositivo, quidni è necessario utilizzare spesso molti dispositivi.
+https://it.wikipedia.org/wiki/Botnet
