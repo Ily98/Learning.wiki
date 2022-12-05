@@ -3,4 +3,7 @@ diventare amministratore con
 
 `su`
 
-zayper in nome_pacchetto
+zypper in nome_pacchetto
+
+zypper in siege
+
